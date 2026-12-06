@@ -13,7 +13,7 @@
     "@tanstack/react-query": "^5.105.3",
     "@tanstack/react-virtual": "^3.14.26",
     "@tauri-apps/api": "^2.12.4",
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.0",
     "highlight.js": "^11.12.0",
     "hls.js": "^1.7.4",
     "js-beautify": "^2.0.3",
